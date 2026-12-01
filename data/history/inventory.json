@@ -1,5 +1,12 @@
 [
   {
+    "cycle": "2026120100",
+    "label": "2026-12-01 00z",
+    "path": "data/history/2026120100.json",
+    "gfs_tiles": "tiles/250mb/2026120100/{z}/{x}/{y}.png",
+    "ecmwf_tiles": "tiles/ecmwf/2026120100/{z}/{x}/{y}.png"
+  },
+  {
     "cycle": "2026113000",
     "label": "2026-11-30 00z",
     "path": "data/history/2026113000.json",
@@ -47,12 +54,5 @@
     "path": "data/history/2026112612.json",
     "gfs_tiles": "tiles/250mb/2026112612/{z}/{x}/{y}.png",
     "ecmwf_tiles": "tiles/ecmwf/2026112612/{z}/{x}/{y}.png"
-  },
-  {
-    "cycle": "2026112600",
-    "label": "2026-11-26 00z",
-    "path": "data/history/2026112600.json",
-    "gfs_tiles": "tiles/250mb/2026112600/{z}/{x}/{y}.png",
-    "ecmwf_tiles": "tiles/ecmwf/2026112600/{z}/{x}/{y}.png"
   }
 ]
