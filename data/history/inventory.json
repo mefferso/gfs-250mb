@@ -19,12 +19,5 @@
     "path": "data/history/2026121012.json",
     "gfs_tiles": "tiles/250mb/2026121012/{z}/{x}/{y}.png",
     "ecmwf_tiles": "tiles/ecmwf/2026121012/{z}/{x}/{y}.png"
-  },
-  {
-    "cycle": "2026120900",
-    "label": "2026-12-09 00z",
-    "path": "data/history/2026120900.json",
-    "gfs_tiles": "tiles/250mb/2026120900/{z}/{x}/{y}.png",
-    "ecmwf_tiles": "tiles/ecmwf/2026120900/{z}/{x}/{y}.png"
   }
 ]
