@@ -1,5 +1,12 @@
 [
   {
+    "cycle": "2026121900",
+    "label": "2026-12-19 00z",
+    "path": "data/history/2026121900.json",
+    "gfs_tiles": "tiles/250mb/2026121900/{z}/{x}/{y}.png",
+    "ecmwf_tiles": "tiles/ecmwf/2026121900/{z}/{x}/{y}.png"
+  },
+  {
     "cycle": "2026121800",
     "label": "2026-12-18 00z",
     "path": "data/history/2026121800.json",
